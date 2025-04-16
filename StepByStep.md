@@ -4,11 +4,12 @@ MCastle is developed on a Paper 1.20.6-130 server. <br>
 It is **necessary** to use a [paper server](https://papermc.io/) because script and SkBee can work differently with spigot servers.
 
 # Installing the plugins
-1. SkBee and script are included in the /plugins folder of the [code](https://github.com/LordRaspy/mcastle/tree/main/plugins). <br>
+1. SkBee and Skript are included in the [release folder](https://github.com/LordRaspy/mcastle/releases). <br>
 It is recommended to use these versions. <br>
-2. After the plugins have been installed and the server has been restarted, the configuration of SkBee and script can be replaced by the one in the code (if the version is the same). <br> 
+2. After the plugins have been installed and the server has been restarted, the configuration of SkBee and Skript can be replaced by the one in the code (if the version is the same). <br> 
 This is not necessary, it only changes the notification settings and gives admins the option to use the “!” token in the game. <br>
-3. Copy the [scripts](https://github.com/LordRaspy/mcastle/tree/main/plugins/Skript/scripts) to the scripts folder of script. The GitHub repository is already a set up version of the MCastle gamemode. But since it contains the variables of my test server, please just follow these steps. This is better for the overall performance of the server.
+3. Copy the scripts to the scripts folder of script. <br>
+For reference, The GitHub repository is already a set up version of the MCastle gamemode. But since it contains the variables of my test server, please just follow these steps and use a release build. This is better for the overall performance of the server.
 
 
 # General settings
